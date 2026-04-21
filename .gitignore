@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# sensitive files
+.env
+**/.env
+# Do NOT ignore the example file
+!.env.example
+!**/.env.example
+
+# temp files
+temp.ipynb
+**/temp.ipynb
+
+# mac files
+.DS_Store
+**/.DS_Store
+
+# R files
+.Rhistory
